@@ -1,5 +1,6 @@
 
-![Screenshot 2024-06-04 002739](https://github.com/Cyb3rN3xt/WormGPTProject/assets/171617342/1f389cc3-5296-4bea-8bc7-9d2d920eb998)
+![Screenshot 2024-06-04 002739](https://github.com/Cyb3rN3xt/WormGPTProject/assets/171617342/c6155529-032d-439f-820e-b9238b13bb7e)
+
 
 # Welcome to the CYB3RN3XT Wiki Page
 
